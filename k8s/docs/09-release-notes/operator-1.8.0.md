@@ -65,7 +65,7 @@ Refer to the documentation [How to upgrade TigerGraph Kubernetes Operator](../04
 
 ## Improvements
 
-- Upgrade the operator dependencies to controller-runtime v0.23.4 and the Kubernetes 1.35 client libraries.
+- Upgrade the operator dependencies to controller-runtime v0.23.3 and the Kubernetes 1.35 client libraries.
 
 ## Bug Fixes
 
