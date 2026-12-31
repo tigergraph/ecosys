@@ -59,7 +59,9 @@ def save_embeddings(embeddings_data, output_csv):
         return
 
     # Ensure output directory exists
-    os.makedirs(os.path.dirname(output_csv), exist_ok=True)
+    output_dir = os.path.dirname(output_csv)
+    if output_dir:
+        os.makedirs(output_dir, exist_ok=True)
 
     # Convert embeddings to space-separated strings
     formatted_embeddings = [" ".join(map(str, row[2])) for row in embeddings_data]
