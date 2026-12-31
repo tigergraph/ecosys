@@ -70,9 +70,9 @@ def find_similar_songs(song_signatures, song_to_users, lsh, threshold=0.05):
 
 def save_results(similar_pairs, output_file):
     """Save similar song pairs with similarity scores to CSV."""
-    os.makedirs(
-        os.path.dirname(output_file), exist_ok=True
-    )  # Ensure output directory exists
+    output_dir = os.path.dirname(output_file)
+    if output_dir:
+        os.makedirs(output_dir, exist_ok=True)  # Ensure output directory exists
 
     df = pd.DataFrame(
         similar_pairs, columns=pd.Index(["song_id_1", "song_id_2", "similarity_score"])
@@ -100,7 +100,7 @@ def main():
     )
     parser.add_argument(
         "--threshold",
-        type=str,
+        type=float,
         default=0.05,
         help="Threshold for similarity score. Pairs with scores below this value will be filtered out.",
     )
