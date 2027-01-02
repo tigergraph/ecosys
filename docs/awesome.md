@@ -48,6 +48,7 @@ A curated list of AWESOME TigerGraph community resources.
 * [**gsql-sublime**](https://github.com/fjblau/gsql-sublime) - syntax formatter for GSQL in Sublime v3
 
 ### Python
+* [**TigerMem**](https://github.com/Srizdebnath/tigermem) - Open-source temporal context and knowledge graph framework for AI agents with Python (`tigermem`) and TypeScript (`@tigermem/sdk`) SDKs, CLI, MCP server, and TigerGraph Savanna Cloud / GSQL 4.x support.
 * [**GSQL Schema Extractor**](https://colab.research.google.com/drive/1Cm-rFTSUJPFFtPx0R_Wqj9MilTCLFE3_?usp=sharing) A python script to extract graph schema and modify extraction into a GSQL schema.
 
 ## Connectors
